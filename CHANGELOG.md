@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/documentdb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([88698e0](https://github.com/CoCreateJS/documentdb/commit/88698e03ed8486636a129050d361e2638c81c7fa))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([bba8647](https://github.com/CoCreateJS/documentdb/commit/bba8647f6bd61a8b62dbd29e77782bca74b26de9))
+* update server dependencies and database behavior ([173baf2](https://github.com/CoCreateJS/documentdb/commit/173baf25598c3569af2d4ac625a7c0304e7d0624))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/documentdb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
