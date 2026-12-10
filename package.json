@@ -49,10 +49,10 @@
     "./dist": "./dist/documentdb.js"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^2.0.1"
+    "@cocreate/webpack": "^3.0.0"
   },
   "dependencies": {
-    "@cocreate/mongodb": "^2.0.1",
-    "@cocreate/utils": "^2.0.2"
+    "@cocreate/mongodb": "^3.0.0",
+    "@cocreate/utils": "^3.0.0"
   }
 }
