@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/documentdb/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([5f2a3d6](https://github.com/CoCreateJS/documentdb/commit/5f2a3d6f94a185c42d024993d8053c3f809a2d50))
+
 ## [3.0.1](https://github.com/CoCreateJS/documentdb/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
